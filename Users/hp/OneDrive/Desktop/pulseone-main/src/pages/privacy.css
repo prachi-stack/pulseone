@@ -1,0 +1,134 @@
+/* ==============================
+   Privacy Policy Base Styles
+   ============================== */
+.privacy-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: Helvetica;
+  color: black;
+  line-height: 1.6;
+  margin-top: 80px;
+}
+
+.privacy-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.privacy-container h2 {
+  font-size: 2rem;
+  margin-top: 30px;
+  color: #1a1a1a;
+}
+
+.privacy-container h3 {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  color: #2c2c2c;
+}
+
+.privacy-container h4 {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  color: #3d3d3d;
+}
+
+.privacy-container p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.privacy-container ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.privacy-container ul li {
+  margin-bottom: 10px;
+}
+
+.privacy-container a {
+  color: #61e786;
+  text-decoration: none;
+}
+
+.privacy-container a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   Responsive Design
+   ============================== */
+
+/* For 1440px (Large Screens) */
+@media (min-width: 1440px) {
+  .privacy-container {
+    max-width: 1300px;
+    padding: 60px;
+    font-size: 1.1rem;
+  }
+
+  .privacy-container h1 {
+    font-size: 3rem;
+  }
+
+  .privacy-container h2 {
+    font-size: 2.5rem;
+  }
+
+  .privacy-container h3 {
+    font-size: 1.8rem;
+  }
+}
+
+/* For Tablets (768px) */
+@media (max-width: 768px) {
+  .privacy-container {
+    padding: 15px 20px;
+  }
+
+  .privacy-container h1 {
+    font-size: 2rem;
+  }
+
+  .privacy-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .privacy-container h3 {
+    font-size: 1.3rem;
+  }
+
+  .privacy-container p {
+    font-size: 0.95rem;
+  }
+}
+
+/* For Mobile (425px) */
+@media (max-width: 425px) {
+  .privacy-container {
+    padding: 15px 20px;
+  }
+
+  .privacy-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .privacy-container h2 {
+    font-size: 1.4rem;
+  }
+
+  .privacy-container h3 {
+    font-size: 1.2rem;
+  }
+
+  .privacy-container ul {
+    margin-left: 15px;
+  }
+
+  .privacy-container p,
+  .privacy-container li {
+    font-size: 0.9rem;
+  }
+}

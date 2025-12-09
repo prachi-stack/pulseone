@@ -1,0 +1,69 @@
+.blog {
+    padding: 112px 64px;
+}
+
+.blogheader {
+        margin-top: 80px;
+
+    margin-bottom: 80px;
+}
+
+.blogheader h1 {
+    font-size: 48px;
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.blog-card {
+  width: 405px;     
+  flex: 0 0 auto;    
+}
+
+.tag {
+    font-size: 14px;
+}
+
+.card-body h5 {
+font-size: 24px;
+margin: 8px 0;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.blog-bottom {
+    margin-top: 24px;
+}
+
+.blogdot {
+    margin: 0 8px;
+}
+
+.blog-desc {
+    font-size: 16px;
+}
+
+
+
+@media (max-width: 768px) {
+    .blog-card {
+  width: 350px;     
+  flex: 0 0 auto;    
+}
+}
+
+@media (min-width: 768px) and (max-width: 1440px) {
+    .blog-card {
+  width: 350px;     
+ }
+}
+
+.ptwo {
+    font-size: 14px;
+}
+
+p {
+    font-size: 16px;
+}
+

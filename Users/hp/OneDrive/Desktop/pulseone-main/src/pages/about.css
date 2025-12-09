@@ -1,0 +1,830 @@
+@font-face {
+  font-family: "HelveticaNeue";
+  src: url("/fonts/HelveticaNeuMedium.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+.abouthero h1 {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.herop {
+  color: black;
+}
+
+.impactp p{
+  font-size: 16px;
+}
+
+.abouthero p {
+  font-size: 24px;
+}
+
+p {
+  font-family: Helvetica;
+}
+
+.br-mobile {
+  display: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "HelveticaNeue";
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 0;
+}
+
+.team {
+  background-color: #EDFFEC;
+}
+
+.teamheader {
+  margin-bottom: 80px;
+}
+
+.memberdesc {
+  margin: 16px 0;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+
+
+.herop {
+  margin-bottom: 32px;
+  font-size: 16px;
+}
+
+.newsright {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+
+.newsrightinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 50px;
+  padding: 0px 4px;
+}
+
+.newsrightinner input {
+  border: none;
+  background: transparent;
+  outline: none;
+  margin: 12px 24px;
+  text-align: left;
+ }
+
+ .newsrightchild {
+  width: 513px;
+ }
+
+.newsrightinner input::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+  /* padding: 12px 0px; */
+  font-size: 16px;
+}
+
+.newsletter-terms {
+  padding: 0 28px;
+  font-size: 12px;
+  padding-top: 8px;
+}
+
+.newsrightinner button {
+  border-radius: 50px;
+  background: black;
+  color: white;
+  padding: 12px 24px;
+  margin-left: auto;
+  font-size: 16px;
+}
+
+p {
+  font-size: 16px;
+}
+
+.impact {
+  padding: 112px 80px;
+}
+
+.custom-rowimg {
+  padding-left: unset !important;
+  padding-right: unset !important;
+}
+
+.memberinfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+
+.impactimg {
+  margin-top: 80px;
+  border-radius: 16px;
+
+}
+
+.custom-gap {
+  gap: 40px;
+}
+
+.newscat {
+  font-size: 16px;
+  display: flex;
+  gap: 4px;
+
+}
+
+.values {
+  padding: 0px 80px 112px 80px;
+}
+
+.valuep {
+  margin-bottom: 13px;
+}
+
+.valueh {
+  margin-bottom: 80px;
+}
+
+
+
+.memberimg img {
+  width: 100%;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  aspect-ratio: 400.00/310.20;
+  border: unset;
+}
+
+.memberimg img:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.col-4 {
+  width: 400px;
+}
+
+.linkedin {
+  width: auto;
+  height: auto;
+}
+
+.linkedin img {
+  width: 20px;
+  height: 20px;
+}
+
+.news {
+  padding: 112px 80px;
+  margin: 0 auto;
+}
+
+.newsheader {
+  margin-bottom: 80px;
+}
+
+.newsheader h1 {
+  margin-bottom: 24px;
+  margin-top: 16px;
+}
+
+.newsimage img {
+  width: 100%;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  aspect-ratio: 405.00/270;
+}
+
+.aboutbtn:hover {
+  background-color: white;
+  border: 3px solid #61E786;
+  color: black;
+}
+
+.newsimage img:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.newsdesc {
+  margin: 24px 0;
+}
+
+.newstag {
+  margin-bottom: 16px;
+  background-color: #eee;
+  width: fit-content;
+  padding: 0 8px;
+  border-radius: 4px;
+}
+
+.readmore {
+  margin-top: auto;
+}
+
+.news col {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.readmoreicon {
+  width: 24px;
+  height: 24px;
+}
+
+.aboutbtn {
+  padding: 8px 20px;
+  background: #61E786;
+  border-radius: 50px;
+  font-weight: 400;
+  font-size: 16px;
+  border: 3px solid transparent;
+
+}
+
+.aboutlast {
+  display: flex;
+  justify-content: center;
+}
+
+.newscard {
+  margin-bottom: 96px;
+}
+
+ .newsrightt {
+    display: none;
+  }
+
+.newsletter {
+  background: #EDFFEC;
+  padding: 112px 80px;
+  margin: 0 auto;
+}
+
+.rightform {
+  margin-left: auto;
+}
+
+.about {
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.aboutbgimg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+  opacity: 12px
+}
+
+.abouthero {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  max-width: 60%;
+}
+
+.aboutherop {
+  letter-spacing: 1.2px;
+}
+
+.team {
+  padding: 112px 80px;
+}
+
+.signup-container {
+  background-color: #e8f5e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 50px;
+  padding: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.email-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 16px 24px;
+  font-size: 16px;
+  background: transparent;
+  color: #666;
+}
+
+.email-input::placeholder {
+  color: #999;
+}
+
+.aboutbtn {
+  background: #61E786;
+  color: black;
+  padding: 8px 20px;
+
+}
+
+.br-desktop {
+  display: inline;
+}
+
+.signup-button {
+  background-color: #000;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.signup-button:hover {
+  background-color: #333;
+}
+
+.signup-button:active {
+  transform: translateY(1px);
+}
+
+.terms-text {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.terms-link {
+  color: #666;
+  text-decoration: underline;
+}
+
+.terms-link:hover {
+  color: #000;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .input-group {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 24px;
+  }
+
+  .abouthero {
+    max-width: 90%;
+  }
+
+  .impact {
+    padding: 64px 20px;
+  }
+
+  .team {
+    padding: 64px 20px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .news,
+  .newsletter {
+    padding: 64px 20px;
+  }
+
+  .values {
+    padding: 64px 20px;
+  }
+
+  .abouthero {
+    text-align: left;
+  }
+
+  .br-desktop {
+    display: none;
+
+    .email-input {
+      width: 100%;
+      text-align: center;
+    }
+
+    .signup-button {
+      width: 100%;
+      border-radius: 24px;
+    }
+  }
+
+  .memberimg img {
+    aspect-ratio: 405.33/270.00;
+    object-fit: cover;
+    border-radius: 16px;
+    filter: grayscale(100%);
+  }
+
+  .inputwrapper {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    /* optional */
+  }
+
+  .input-wrapper input {
+    width: 100%;
+    padding: 1rem 2rem;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-size: 16px;
+  }
+
+  .input-wrapper button {
+    position: absolute;
+    right: 0px;
+    height: 86%;
+    background: #000;
+    border: none;
+    border-radius: 50px;
+    width: 108px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 4px;
+
+  }
+
+
+  .col-lg-3,
+  .col-md-6,
+  .col-12 {
+    border: none !important;
+  }
+
+  svg {
+    width: 48px;
+    height: 48px;
+  }
+
+   
+
+  @media (max-width: 1440px) {
+    .rightform {
+      margin-left: 0%;
+    }
+
+    .newsrightchild {
+      /* display: flex;
+      flex-direction: column;
+      align-items: center; */
+      margin: 0 auto;
+      width: 400px;
+ }
+
+ .newsrightinner {
+  padding: 4px;
+ }
+
+ .newsletter-terms{
+  text-align: left;
+ }
+ 
+    .newsletter {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .newsleft {
+      margin-bottom: 64px;
+    }
+    h1 {
+      font-size: 30px;
+    }
+  }
+
+  .memberimg img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 16px;
+    filter: grayscale(100%);
+  }
+
+  .herop {}
+
+  .impactheading,
+  h1 {
+    margin-bottom: 20px;
+
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1440px) {
+
+.newsrightinner button {
+
+    border-radius: 50px;
+    background: black;
+    color: white;
+    padding: 1px 33px;
+    margin-left: auto;
+    font-size: 16px;
+    height: 53px;
+}
+
+  .newsrightinner {
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding: 4px 4px;
+}
+
+
+  .abouthero h1 {
+    margin-bottom: 1rem;
+  }
+
+  .newsleft {
+    margin-bottom: 64px;
+  }
+
+      
+
+  .newsletter {
+    text-align: center;
+  }
+
+  .newsright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+  .newsright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    height: 70dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .abouthero {
+    margin: 0 4rem;
+  }
+
+  .br-desktop {
+    display: none;
+  }
+}
+
+
+.inputwrapper input {
+  width: 100%;
+  padding: 1rem 2rem;
+  border: 1px solid black;
+  border-radius: 50px;
+  font-size: 16px;
+}
+
+.inputwrapper button {
+  position: absolute;
+  height: 86%;
+  right: 0px;
+  background: #000;
+  border: none;
+  border-radius: 50px;
+  width: 108px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4px;
+
+}
+
+.searchbox-wrap {
+  display: flex;
+  width: 500px;
+  margin-top: 8%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 50px;
+  border: 1px solid black;
+
+  input {
+    flex: 1;
+    padding: 30px 20px;
+    font-size: 1.1em;
+    border: none;
+    box-shadow: none;
+    background: #EDFFEC;
+  }
+
+  button {
+    padding-right: 10px;
+
+    background-color: #EDFFEC;
+    border-radius: 50px;
+    cursor: pointer;
+    cursor: hand;
+
+    span {
+      margin-left: 50px;
+      padding: 24px 45px;
+
+      font-size: 0.9em;
+      text-transform: uppercase;
+      font-weight: 300;
+      color: #fff;
+      background-color: black;
+
+      border-radius: 50px;
+
+      &:hover {
+        background-color: black;
+      }
+
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .br-mobile {
+    display: inline;
+  }
+
+  .newsrightt {
+    display: block;
+  }
+
+   
+
+  .newsrighttinner {
+  display: flex;
+  flex-direction: column; /* input aur button ek column me aa jayenge */
+  gap: 10px; /* beech me spacing */
+ }
+
+
+.newsrighttinner input,
+.newsrighttinner button {
+  display: block;
+   margin-bottom: 10px;
+   width: 100%;
+}
+
+
+.newsrighttinner input {
+  border-radius: 50px;
+  padding: 12px;
+  background: transparent;
+}
+
+.newsleft {
+  margin-bottom: 24px;
+}
+
+.abouthero h1 {
+  font-size: 40px;
+}
+
+.abouthero p {
+  font-size: 18px;
+}
+
+.newsleft h1 {
+  margin-bottom: 12px;
+}
+
+.newsrighttinner button {
+  border-radius: 50px;
+  background: black;
+  padding: 12px 0px;
+  color: white;
+}
+
+  .newsrightt p {
+    font-size: 12px;
+    text-align: left;
+  }
+
+  .newsright {
+    display: none;
+  }
+
+  p {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .newsheader {
+    margin-bottom: 48px;
+}
+
+.newscard {
+  margin-bottom: 48px;
+}
+
+.aboutbtn {
+  padding: 12px 28px;
+}
+
+.newsrightchild {
+  width: 100%;
+}
+
+.newsrightinner input {
+  padding: 4px 4px 4px 0;
+}
+
+.newsrightinner button {
+    border-radius: 50px;
+    background: black;
+    color: white;
+    padding: 1px 17px;
+    margin-left: auto;
+    font-size: 16px;
+    height: 53px;
+}
+}
+
+@media (max-width:500px) {
+  .newsrightinner button {
+    border-radius: 50px;
+    background: black;
+    color: white;
+    padding: 1px 20px;
+    margin-left: auto;
+    font-size: 16px;
+    height: 53px;
+}
+ 
+}

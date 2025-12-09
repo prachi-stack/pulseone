@@ -1,0 +1,21 @@
+.whatsapp-link {
+    position: fixed;
+    bottom: 50px;
+    width: 47px;
+    margin-left: 40px;
+    z-index: 9999;
+}
+
+.whatsapp-link img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+@media (max-width: 500px) {
+    .whatsapp-link {
+        width: 40px;
+        margin-left: 20px;
+    }
+}
